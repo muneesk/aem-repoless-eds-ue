@@ -3,3 +3,11 @@ mountpoints:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
     suffix: ".html"
+  /eds-whitelabel:
+    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/eds-whitelabel/main"
+    type: "markup"
+    suffix: ".html"
+  /eds-newco:
+    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/eds-newco/main"
+    type: "markup"
+    suffix: ".html"
